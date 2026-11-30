@@ -70,3 +70,10 @@ body {
 .note a { color: var(--primary); }
 .note--chosen { padding: 12px 16px; border-radius: 14px; background: #fff; color: var(--ink); font-size: 15px; }
 #form-frame { display: block; width: 100%; min-height: 700px; border: 0; }
+.panel {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 16px;
+  padding: 20px; border-radius: 20px; background: #fff;
+  box-shadow: 0 4px 16px rgba(123, 63, 214, .12);
+}
+.panel p { margin: 0; color: var(--muted); }
+.section__cta { margin: 20px 0 0; }
