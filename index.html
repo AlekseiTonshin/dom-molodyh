@@ -19,32 +19,34 @@
 
     <section class="section">
       <h2>Наши пространства</h2>
-      <div id="spaces" class="grid"></div>
+      <div class="panel">
+        <p>Перед бронированием ознакомьтесь с описанием пространств: фото, вместимость и оснащение.</p>
+        <button class="btn" id="pdf-link">Посмотреть пространства</button>
+      </div>
     </section>
 
     <section class="section">
       <h2>Как это работает</h2>
       <ol class="steps">
-        <li>Выберите подходящее пространство.</li>
+        <li>Посмотрите описание пространств и выберите подходящее.</li>
         <li>Нажмите «Забронировать» и заполните форму.</li>
         <li>Дождитесь ответа администратора центра.</li>
       </ol>
+      <p class="section__cta"><button class="btn" data-open-form>Забронировать</button></p>
     </section>
   </main>
 
   <!-- Экран 2: форма -->
   <section id="screen-form" class="screen" hidden>
     <div class="topbar">
-      <button id="back" class="btn btn--ghost">← К пространствам</button>
+      <button id="back" class="btn btn--ghost">← Назад</button>
     </div>
-    <p id="chosen" class="note note--chosen" hidden></p>
     <iframe id="form-frame" name="ya-form-6ad9cb5b95add5d1b4c4c88f" title="Форма бронирования"></iframe>
     <p class="note">Форма не загружается? <a href="#" id="form-link">Открыть в браузере</a></p>
   </section>
 
   <script src="https://unpkg.com/@vkontakte/vk-bridge/dist/browser.min.js"></script>
   <script src="https://forms.yandex.ru/_static/embed.js"></script>
-  <script src="js/spaces.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
